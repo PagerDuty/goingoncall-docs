@@ -44,14 +44,14 @@ This guide is a resource for individuals, managers, and teams to use when evalua
 
 ### Recommendations for Managers
 
-- [Ettiquette and Setting Expectations](/managers/#etiquette-and-setting-expectations)
+- [Etiquette and Setting Expectations](/managers/#etiquette-and-setting-expectations)
 	- [Humane On-Call](/managers/#humane-on-call)
 	- [Team Participation](/managers/#team-participation)
 	- [Attrition](/managers/#attrition)
 - [Time Management](/managers/#time-management)
 - [Burnout](/managers/#burnout)
 	- [Monitoring Team Health](/managers/#monitoring-team-health)
-	- [Working on Systemic Improvement with Peers](/managers/#working-on-systemic-improvement-with-peers)
+	- [Working on Systematic Improvement with Peers](/managers/#working-on-systematic-improvement-with-peers)
 
 ### Implementation Suggestions
 

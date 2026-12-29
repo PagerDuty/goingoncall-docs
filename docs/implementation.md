@@ -27,7 +27,7 @@ If you and your team are completely new to on-call, here are some suggestions of
 
 ## Leverage Traditional NOCs
 
-If your organization already relies on a 24x7 NOC for monitoring status and responding to alerts, you might migrate to your team on-call in phases. There are two major methods for doing this:
+If your organization already relies on a 24x7 NOC for monitoring status and responding to alerts, you might migrate your team to on-call in phases. There are two major methods for doing this:
 
 - Assign your team as escalation or “Level 2” for your services and allow the NOC to respond as “Level 1.”
 - Divide common alerts into tasks that the NOC can easily manage and those which require your team’s access and expertise. You might make use of [PagerDuty Rundeck](https://rundeck.com), for example, to give the NOC team access to certain tasks in your environments.

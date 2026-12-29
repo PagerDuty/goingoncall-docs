@@ -19,7 +19,7 @@ For local development on your native device,
 1. Install [Pygments](https://pygments.org/) if you want syntax highlighting for any code examples. `pip install pygments`
 1. Install the [PagerDuty MkDocs Theme](https://github.com/pagerduty/mkdocs-theme-pagerduty).
     1. `git clone https://github.com/pagerduty/mkdocs-theme-pagerduty`
-    1. `cd mkdocs-theme-pagerduty & python3 setup.py install`
+    1. `cd mkdocs-theme-pagerduty && python3 setup.py install`
 1. To test locally, run `mkdocs serve` from the project directory.
 1. You can now view the website in your browser at `http://127.0.0.1:8000`. The site will automatically update as you edit the code.
 
@@ -30,7 +30,7 @@ For local development using Docker,
 1. Run the container and pass through your current working directory. `docker run -v $(pwd):/docs -p 127.0.0.1:8000:8000 mkdocs`
 1. You can now view the website in your browser at `http://127.0.0.1:8000`. The site will automatically update as you edit the code.
 
-_Note: If you're using an Apple Silicon device, add `--platform linux/arm64/v8` to the `docker build` command to get a native Apple Silicon image. That will work faster than translating an arm64 image._
+_Note: If you're using an Apple Silicon device, add `--platform linux/arm64/v8` to the `docker build` command to get a native Apple Silicon image. That will work faster than translating an amd64 image._
 
 ## Deploying
 1. Run `mkdocs build --clean` to produce the static site for upload.
