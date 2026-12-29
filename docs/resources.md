@@ -1,6 +1,6 @@
 ![Additional Resources](/assets/images/headers/OnCall-Resources.png)
 
-These other [Ops Guides](https://pagerduty.com/ops-guides) in our library will also be helpful if you are interested in learning more about any of the following topic:
+These other [Ops Guides](https://pagerduty.com/ops-guides) in our library will also be helpful if you are interested in learning more about any of the following topics:
 
 - [Full Service Ownership](https://ownership.pagerduty.com)
 - [Incident Response](https://response.pagerduty.com), particularly the section [Being On-Call](https://response.pagerduty.com/oncall/being_oncall/)
